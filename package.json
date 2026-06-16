@@ -1,0 +1,27 @@
+{
+  "name": "assistant",
+  "main": "electron-main.cjs",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "electron:dev": "cross-env NODE_ENV=development electron .",
+    "electron:build": "vite build && electron-builder",
+    "test": "start /B bin\\Debug\\net10.0-windows\\SolidWorksRunner.exe && timeout /t 4 /nobreak > nul && node src/tests/runner.js",
+    "command": "node src/tests/command.js"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^7.0.0",
+    "cross-env": "^10.1.0",
+    "electron": "^41.4.0",
+    "svelte": "^5.55.4",
+    "svelte-loading-spinners": "^0.3.6",
+    "vite": "^8.0.10"
+  },
+  "dependencies": {
+    "marked": "^18.0.3"
+  }
+}

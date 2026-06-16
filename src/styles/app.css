@@ -1,0 +1,27 @@
+:root {
+  --white: #FFFFFF;
+  --gray1: #F5F5F5;
+  --gray2: #E9E9E9;
+  --gray3: #A6A6A6;
+  --gray4: #6B6B6B;
+  --dark: #4A4A4A;
+}
+body {
+  margin: 0px;
+  padding: 0px;
+  color: var(--dark);
+  background-color: var(--gray1);
+  font-family: 'Inter', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 13px;
+}
+html, body, #app {
+  height: 100%;
+}
+#app {
+  display: flex;
+  flex-direction: column;
+}
+

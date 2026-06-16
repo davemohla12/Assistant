@@ -1,0 +1,14 @@
+C:\Users\davem\OneDrive\Documents\Files\Assistant\solidworks-generator\obj\Debug\net10.0-windows\EnumGenerator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\davem\OneDrive\Documents\Files\Assistant\solidworks-generator\obj\Debug\net10.0-windows\EnumGenerator.AssemblyInfoInputs.cache
+C:\Users\davem\OneDrive\Documents\Files\Assistant\solidworks-generator\obj\Debug\net10.0-windows\EnumGenerator.AssemblyInfo.cs
+C:\Users\davem\OneDrive\Documents\Files\Assistant\solidworks-generator\obj\Debug\net10.0-windows\EnumGenerator.csproj.CoreCompileInputs.cache
+C:\Users\davem\OneDrive\Documents\Files\Assistant\solidworks-generator\bin\Debug\net10.0-windows\EnumGenerator.exe
+C:\Users\davem\OneDrive\Documents\Files\Assistant\solidworks-generator\bin\Debug\net10.0-windows\EnumGenerator.deps.json
+C:\Users\davem\OneDrive\Documents\Files\Assistant\solidworks-generator\bin\Debug\net10.0-windows\EnumGenerator.runtimeconfig.json
+C:\Users\davem\OneDrive\Documents\Files\Assistant\solidworks-generator\bin\Debug\net10.0-windows\EnumGenerator.dll
+C:\Users\davem\OneDrive\Documents\Files\Assistant\solidworks-generator\bin\Debug\net10.0-windows\EnumGenerator.pdb
+C:\Users\davem\OneDrive\Documents\Files\Assistant\solidworks-generator\obj\Debug\net10.0-windows\EnumGenerator.dll
+C:\Users\davem\OneDrive\Documents\Files\Assistant\solidworks-generator\obj\Debug\net10.0-windows\refint\EnumGenerator.dll
+C:\Users\davem\OneDrive\Documents\Files\Assistant\solidworks-generator\obj\Debug\net10.0-windows\EnumGenerator.pdb
+C:\Users\davem\OneDrive\Documents\Files\Assistant\solidworks-generator\obj\Debug\net10.0-windows\EnumGenerator.genruntimeconfig.cache
+C:\Users\davem\OneDrive\Documents\Files\Assistant\solidworks-generator\obj\Debug\net10.0-windows\ref\EnumGenerator.dll
